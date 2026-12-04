@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trevus Martial Arts — Escola Cristã de Artes Marciais | Umuarama-PR</title>
+  <meta name="description" content="Formando campeões nos tatames e na vida. Jiu-Jitsu e Muay Thai na Av. Pres. Castelo Branco, 3203 - Umuarama-PR. Nota 5.0 no Google. Agende sua aula experimental grátis." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Trevus Martial Arts — Umuarama-PR" />
+  <meta property="og:description" content="Escola Cristã de Artes Marciais. Jiu-Jitsu e Muay Thai em Umuarama-PR. Nota 5.0 no Google." />
+  <meta property="og:type" content="website" />
+
+  <!-- Schema.org LocalBusiness (SEO Local para Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Trevus Martial Arts",
+    "description": "Escola Cristã de Artes Marciais em Umuarama-PR. Aulas de Jiu-Jitsu e Muay Thai para todas as idades.",
+    "telephone": "+55-44-2020-1980",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Pres. Castelo Branco, 3203 - Zona VI",
+      "addressLocality": "Umuarama",
+      "addressRegion": "PR",
+      "postalCode": "87503-200",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "138"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "08:00",
+        "closes": "21:30"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/trevusmartialarts/",
+      "https://www.youtube.com/@trevusmartialarts"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            trevusDark: '#0B0F17',
+            trevusSurface: '#121824',
+            trevusBlue: '#2563EB',
+            trevusBlueHover: '#1D4ED8',
+            wppGreen: '#22C55E',
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0F17;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    .text-outline-light {
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.28);
+    }
+    .text-outline-dark {
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(15, 23, 42, 0.2);
+    }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+      100% { transform: scale(1); }
+    }
+    .animate-ken-burns {
+      animation: kenBurns 16s ease-in-out infinite;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 26s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    .glow-blue {
+      box-shadow: 0 0 28px rgba(37, 99, 235, 0.45);
+    }
+    .glow-blue:hover {
+      box-shadow: 0 0 38px rgba(37, 99, 235, 0.7);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-trevusBlue selection:text-white">
+
+  <!-- =========================================================
+       CONFIGURAÇÃO RÁPIDA (TROQUE O WHATSAPP AQUI SE PRECISAR)
+  ========================================================== -->
+  <script>
+    const CONFIG_TREVUS = {
+      whatsappNumero: "554420201980", // Telefone oficial do Maps (se o WhatsApp for outro celular, basta alterar aqui)
+      instagramUrl: "https://www.instagram.com/trevusmartialarts/",
+      youtubeUrl: "https://www.youtube.com/@trevusmartialarts",
+    };
+
+    function abrirWhatsApp(mensagem) {
+      const texto = encodeURIComponent(mensagem || "Olá! Vim pelo site da Trevus e gostaria de agendar minha aula experimental grátis.");
+      window.open(`https://wa.me/${CONFIG_TREVUS.whatsappNumero}?text=${texto}`, "_blank");
+    }
+  </script>
+
+  <!-- ==================== MENU FIXO ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#0B0F17]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <svg class="w-8 h-8 text-trevusBlue transition-transform duration-300 group-hover:rotate-12" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+          <circle cx="32" cy="18" r="11" />
+          <circle cx="20" cy="34" r="11" />
+          <circle cx="44" cy="34" r="11" />
+          <path d="M29 41 L35 41 L37 56 L27 56 Z" />
+        </svg>
+        <div class="leading-none">
+          <span class="font-display text-2xl tracking-wider text-white block">TREVUS</span>
+          <span class="font-mono text-[9px] tracking-[0.26em] text-slate-400 uppercase block mt-0.5">MARTIAL ARTS</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 font-mono text-xs tracking-[0.16em] text-slate-300 uppercase">
+        <a href="#modalidades" class="hover:text-white transition-colors">Modalidades</a>
+        <a href="#professores" class="hover:text-white transition-colors">Professores</a>
+        <a href="#galeria" class="hover:text-white transition-colors">Galeria</a>
+        <a href="#horarios" class="hover:text-white transition-colors">Horários</a>
+        <a href="#planos" class="hover:text-white transition-colors">Planos</a>
+        <a href="#contato" class="hover:text-white transition-colors">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="abrirWhatsApp('Olá! Quero agendar minha aula experimental grátis na Trevus!')" class="bg-trevusBlue hover:bg-trevusBlueHover text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-all duration-300 hover:-translate-y-0.5 glow-blue flex items-center gap-1.5">
+          Aula grátis <span>↗</span>
+        </button>
+
+        <button id="btn-mobile-menu" class="lg:hidden p-2 rounded-xl border border-white/15 text-slate-200 hover:bg-white/10" aria-label="Abrir menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#0B0F17] border-t border-white/10 px-6 py-5 space-y-4 font-mono text-xs tracking-[0.18em] uppercase text-slate-300">
+      <a href="#modalidades" class="block hover:text-white mobile-link">Modalidades</a>
+      <a href="#professores" class="block hover:text-white mobile-link">Professores</a>
+      <a href="#galeria" class="block hover:text-white mobile-link">Galeria</a>
+      <a href="#horarios" class="block hover:text-white mobile-link">Horários</a>
+      <a href="#planos" class="block hover:text-white mobile-link">Planos</a>
+      <a href="#contato" class="block hover:text-white mobile-link">Contato</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO (CAPA ESCURA) ==================== -->
+  <section id="inicio" class="relative pt-32 pb-16 lg:pt-40 lg:pb-24 bg-[#0B0F17] overflow-hidden">
+    <div class="absolute top-20 left-1/4 w-96 h-96 bg-trevusBlue/15 rounded-full blur-[130px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex items-center gap-3 font-mono text-xs tracking-[0.2em] text-trevusBlue uppercase">
+            <span class="w-8 h-[1px] bg-trevusBlue/70"></span>
+            <span>Escola Cristã de Artes Marciais · Umuarama-PR</span>
+          </div>
+
+          <h1 class="font-display uppercase leading-[0.88] tracking-wide">
+            <span class="block text-6xl sm:text-8xl lg:text-[108px] text-white">TREVUS</span>
+            <span class="block text-6xl sm:text-8xl lg:text-[108px] text-outline-light">MARTIAL ARTS</span>
+          </h1>
+
+          <p class="text-slate-300 text-lg sm:text-xl max-w-xl leading-relaxed">
+            Formando campeões nos tatames e na vida. <strong class="text-white">Jiu-Jitsu</strong> e <strong class="text-white">Muay Thai</strong> em um só lugar, com fé, disciplina e família.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 font-mono text-xs tracking-wider text-slate-200 uppercase">
+              <span class="text-amber-400">★</span> 5.0 no Google (138 avaliações)
+            </span>
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 font-mono text-xs tracking-wider text-slate-200 uppercase">
+              <span class="text-trevusBlue">👥</span> +500 Alunos
+            </span>
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 font-mono text-xs tracking-wider text-slate-200 uppercase">
+              <span class="text-trevusBlue">♣</span> Escola Cristã
+            </span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-3">
+            <button onclick="abrirWhatsApp('Olá! Gostaria de agendar minha aula experimental grátis na Trevus!')" class="bg-trevusBlue hover:bg-trevusBlueHover text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:-translate-y-0.5 glow-blue flex items-center justify-center gap-2">
+              Agendar aula grátis <span>↗</span>
+            </button>
+            <a href="#modalidades" class="bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              Conheça as modalidades <span>↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna Direita (Foto Aérea Animada) -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-3xl overflow-hidden border border-white/15 bg-trevusSurface shadow-2xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4.3]">
+            <img
+              src="imagens/631366403_25964826996481452_4283139342853922272_n.jpg"
+              alt="Fachada Trevus Martial Arts Umuarama"
+              class="w-full h-full object-cover object-center animate-ken-burns"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17]/80 via-transparent to-transparent"></div>
+          </div>
+
+          <div class="absolute top-5 -right-2 sm:right-4 bg-trevusBlue text-white font-mono text-[11px] font-semibold tracking-widest uppercase px-4 py-2 rounded-full shadow-xl rotate-3 animate-float">
+            JIU-JITSU · MUAY THAI
+          </div>
+
+          <div class="absolute -bottom-5 left-4 sm:-left-6 bg-[#111622]/95 backdrop-blur-md border border-white/15 rounded-2xl px-5 py-4 shadow-2xl flex items-center gap-3.5 animate-float" style="animation-delay: 1.2s;">
+            <svg class="w-8 h-8 text-trevusBlue shrink-0" viewBox="0 0 64 64" fill="currentColor">
+              <circle cx="32" cy="18" r="11" />
+              <circle cx="20" cy="34" r="11" />
+              <circle cx="44" cy="34" r="11" />
+              <path d="M29 41 L35 41 L37 56 L27 56 Z" />
+            </svg>
+            <div>
+              <span class="font-display text-2xl text-white leading-none block">+500</span>
+              <span class="font-mono text-[10px] tracking-[0.15em] text-slate-400 uppercase">Alunos nos tatames</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-20 flex flex-col items-center gap-3 text-slate-500">
+        <span class="font-mono text-[10px] tracking-[0.28em] uppercase">Role para explorar</span>
+        <div class="w-[1px] h-10 bg-gradient-to-b from-trevusBlue to-transparent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAIXA ANIMADA (MARQUEE) ==================== -->
+  <div class="bg-[#0F141F] border-y border-white/10 py-5 overflow-hidden select-none">
+    <div class="marquee-track items-center gap-10 font-display text-2xl sm:text-3xl tracking-wider uppercase text-white">
+      <div class="flex items-center gap-10 pr-10">
+        <span>NOTA 5.0 NO GOOGLE</span><span class="text-trevusBlue text-base">◆</span>
+        <span>+500 ALUNOS</span><span class="text-trevusBlue text-base">◆</span>
+        <span>UMUARAMA-PR</span><span class="text-trevusBlue text-base">◆</span>
+        <span>DISCIPLINA &amp; HONRA</span><span class="text-trevusBlue text-base">◆</span>
+        <span>SUL BRASILEIRO</span><span class="text-trevusBlue text-base">◆</span>
+        <span>JIU-JITSU</span><span class="text-trevusBlue text-base">◆</span>
+        <span>MUAY THAI</span><span class="text-trevusBlue text-base">◆</span>
+        <span>ESCOLA CRISTÃ</span><span class="text-trevusBlue text-base">◆</span>
+      </div>
+      <div class="flex items-center gap-10 pr-10" aria-hidden="true">
+        <span>NOTA 5.0 NO GOOGLE</span><span class="text-trevusBlue text-base">◆</span>
+        <span>+500 ALUNOS</span><span class="text-trevusBlue text-base">◆</span>
+        <span>UMUARAMA-PR</span><span class="text-trevusBlue text-base">◆</span>
+        <span>DISCIPLINA &amp; HONRA</span><span class="text-trevusBlue text-base">◆</span>
+        <span>SUL BRASILEIRO</span><span class="text-trevusBlue text-base">◆</span>
+        <span>JIU-JITSU</span><span class="text-trevusBlue text-base">◆</span>
+        <span>MUAY THAI</span><span class="text-trevusBlue text-base">◆</span>
+        <span>ESCOLA CRISTÃ</span><span class="text-trevusBlue text-base">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== A ESCOLA (FUNDO BRANCO) ==================== -->
+  <section class="bg-white text-slate-900 py-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 space-y-6">
+          <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block">A Escola</span>
+          <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-slate-950">
+            Muito mais do que um lugar
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            A <strong class="text-slate-950">Trevus Martial Arts</strong> é uma escola cristã de artes marciais em <strong class="text-slate-950">Umuarama-PR</strong>. Reunimos Jiu-Jitsu e Muay Thai de alto nível com um propósito maior: formação de caráter, disciplina e fé — dentro e fora do tatame.
+          </p>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            Do primeiro nó do quimono ao pódio do <strong class="text-slate-950">Sul Brasileiro</strong>, cada aluno é preparado técnica e moralmente. Aqui, campeonato se ganha no tatame — e na vida.
+          </p>
+          <div class="pt-2">
+            <a href="https://www.instagram.com/trevusmartialarts/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-semibold px-7 py-3.5 rounded-full transition-all duration-300">
+              Seguir @trevusmartialarts <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="grid grid-cols-2 gap-4 sm:gap-6">
+            <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-transform">
+              <span class="font-display text-4xl sm:text-5xl text-slate-950 block">500+</span>
+              <span class="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase mt-2 block">Alunos ativos e formados</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-transform">
+              <span class="font-display text-4xl sm:text-5xl text-slate-950 block">5.0 ★</span>
+              <span class="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase mt-2 block">138 avaliações no Google</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-transform">
+              <span class="font-display text-4xl sm:text-5xl text-slate-950 block">7K+</span>
+              <span class="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase mt-2 block">Seguidores no Instagram</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-transform">
+              <span class="font-display text-4xl sm:text-5xl text-slate-950 block">100%</span>
+              <span class="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase mt-2 block">Compromisso com fé, disciplina e caráter</span>
+            </div>
+          </div>
+
+          <div class="relative rounded-3xl overflow-hidden border border-slate-200 h-72 sm:h-80 group shadow-md bg-slate-900">
+            <img
+              src="imagens/761573681_18025940147849949_6690088454555301684_n.jpg"
+              alt="Graduação Trevus Martial Arts"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+            <span class="absolute bottom-5 left-6 font-mono text-xs font-semibold tracking-[0.2em] text-white uppercase">
+              Turmas para todas as idades
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODALIDADES (FUNDO CLARO) ==================== -->
+  <section id="modalidades" class="bg-slate-50 text-slate-900 py-24 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block mb-3">Modalidades</span>
+          <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-slate-950">
+            Dois tatames,<br />um só propósito
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg mt-4 max-w-xl">
+            Jiu-Jitsu e Muay Thai lado a lado na mesma casa — do início ao alto rendimento, para todas as idades.
+          </p>
+        </div>
+        <button onclick="abrirWhatsApp('Olá! Quero conhecer melhor as modalidades da Trevus!')" class="bg-slate-950 hover:bg-trevusBlue text-white font-semibold px-7 py-4 rounded-full transition-all duration-300 self-start md:self-auto flex items-center gap-2">
+          Escolher minha modalidade <span>↗</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Card Grande Esquerda: Jiu-Jitsu -->
+        <div onclick="abrirWhatsApp('Olá! Quero saber sobre as turmas de Jiu-Jitsu!')" class="cursor-pointer lg:col-span-7 relative rounded-3xl overflow-hidden min-h-[420px] lg:min-h-[560px] bg-slate-900 group shadow-xl">
+          <img
+            src="imagens/929735403_1727822995673545_5167602154258243168_n.jpg"
+            alt="Jiu-Jitsu Trevus"
+            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-[#0B0F17]/35 to-transparent"></div>
+          <div class="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/15 backdrop-blur-md text-white flex items-center justify-center group-hover:bg-trevusBlue transition-colors">↗</div>
+          <div class="absolute bottom-8 left-8 right-8">
+            <span class="inline-block bg-trevusBlue text-white font-mono text-xs font-bold px-3.5 py-1 rounded-full mb-3">ARTE SUAVE</span>
+            <h3 class="font-display text-4xl sm:text-5xl text-white uppercase tracking-wide">Jiu-Jitsu</h3>
+            <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-md">
+              Técnica refinada, defesa pessoal, turmas do Kids ao Master e No Gi com foco em evolução real para todas as idades.
+            </p>
+          </div>
+        </div>
+
+        <!-- Coluna Direita (2 Cards Empilhados) -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <!-- Card Muay Thai -->
+          <div onclick="abrirWhatsApp('Olá! Quero saber sobre as turmas de Muay Thai!')" class="cursor-pointer relative rounded-3xl overflow-hidden min-h-[265px] flex-1 bg-slate-900 group shadow-xl">
+            <img
+              src="imagens/928494975_18405828091205615_4561581175181778785_n.jpg"
+              alt="Muay Thai Trevus"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-[#0B0F17]/45 to-transparent"></div>
+            <div class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/15 backdrop-blur-md text-white flex items-center justify-center group-hover:bg-trevusBlue transition-colors">↗</div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="inline-block bg-trevusBlue text-white font-mono text-xs font-bold px-3 py-1 rounded-full mb-2">STRIKING</span>
+              <h3 class="font-display text-3xl sm:text-4xl text-white uppercase tracking-wide">Muay Thai</h3>
+              <p class="text-slate-300 text-sm mt-1.5">
+                A arte das oito armas. Precisão, condicionamento físico de elite e foco mental em cada treino.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card Competição & Pódio -->
+          <div onclick="abrirWhatsApp('Olá! Quero saber sobre os treinos de Competição e Alto Rendimento na Trevus!')" class="cursor-pointer relative rounded-3xl overflow-hidden min-h-[265px] flex-1 bg-slate-900 group shadow-xl">
+            <img
+              src="imagens/853566725_18399856159205615_6577620849318780808_n.jpg"
+              alt="Campeã Trevus no pódio IBJJF"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-[#0B0F17]/45 to-transparent"></div>
+            <div class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/15 backdrop-blur-md text-white flex items-center justify-center group-hover:bg-trevusBlue transition-colors">↗</div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="inline-block bg-trevusBlue text-white font-mono text-xs font-bold px-3 py-1 rounded-full mb-2">ALTO RENDIMENTO</span>
+              <h3 class="font-display text-3xl text-white uppercase tracking-wide">Competição &amp; Pódio</h3>
+              <p class="text-slate-300 text-sm mt-1.5">
+                Preparação técnica, física e mental para campeonatos estaduais, nacionais e internacionais.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSORES (FUNDO BRANCO) ==================== -->
+  <section id="professores" class="bg-white text-slate-900 py-24 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="mb-14">
+        <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block mb-3">Professores</span>
+        <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-slate-950">Quem conduz os treinos</h2>
+        <p class="text-slate-600 text-base sm:text-lg mt-3">
+          Duas lideranças, duas artes, um mesmo compromisso com a evolução de cada aluno.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Prof. Vander Carlini -->
+        <div class="relative overflow-hidden bg-slate-50 border border-slate-200/90 rounded-3xl p-8 sm:p-10 shadow-sm hover:shadow-lg transition-shadow">
+          <div class="flex items-center gap-5 mb-7">
+            <div class="relative shrink-0">
+              <div class="w-24 h-24 rounded-full bg-slate-950 ring-4 ring-trevusBlue/25 overflow-hidden">
+                <img
+                  src="imagens/professorVanderCarlini (2).jpg"
+                  alt="Prof. Vander Carlini"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+              <span class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-white shadow flex items-center justify-center text-trevusBlue text-sm">♣</span>
+            </div>
+            <div>
+              <h3 class="font-display text-3xl uppercase text-slate-950 tracking-wide">Prof. Vander Carlini</h3>
+              <p class="font-mono text-xs font-semibold tracking-[0.14em] text-trevusBlue uppercase mt-1">Head Coach de Jiu-Jitsu</p>
+            </div>
+          </div>
+
+          <ul class="space-y-3 text-slate-600 mb-8">
+            <li class="flex items-center gap-3"><span class="text-trevusBlue text-xs">◆</span> Jiu-Jitsu clássico &amp; No Gi</li>
+            <li class="flex items-center gap-3"><span class="text-trevusBlue text-xs">◆</span> Turmas do Kids ao Master (todas as idades)</li>
+            <li class="flex items-center gap-3"><span class="text-trevusBlue text-xs">◆</span> Preparação para competições</li>
+          </ul>
+
+          <a href="https://www.instagram.com/vander_carlinijj/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-semibold text-sm px-6 py-3 rounded-full transition-colors">
+            @vander_carlinijj <span>↗</span>
+          </a>
+        </div>
+
+        <!-- Prof. Renato Matsumoto -->
+        <div class="relative overflow-hidden bg-slate-50 border border-slate-200/90 rounded-3xl p-8 sm:p-10 shadow-sm hover:shadow-lg transition-shadow">
+          <div class="flex items-center gap-5 mb-7">
+            <div class="relative shrink-0">
+              <div class="w-24 h-24 rounded-full bg-slate-950 ring-4 ring-trevusBlue/25 overflow-hidden">
+                <img
+                  src="imagens/professorRenatoMatsumoto (2).jpg"
+                  alt="Prof. Renato Matsumoto"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+              <span class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-white shadow flex items-center justify-center text-trevusBlue text-sm">♣</span>
+            </div>
+            <div>
+              <h3 class="font-display text-3xl uppercase text-slate-950 tracking-wide">Prof. Renato Matsumoto</h3>
+              <p class="font-mono text-xs font-semibold tracking-[0.14em] text-trevusBlue uppercase mt-1">Head Coach de Muay Thai</p>
+            </div>
+          </div>
+
+          <ul class="space-y-3 text-slate-600 mb-8">
+            <li class="flex items-center gap-3"><span class="text-trevusBlue text-xs">◆</span> Muay Thai tradicional</li>
+            <li class="flex items-center gap-3"><span class="text-trevusBlue text-xs">◆</span> Condicionamento físico</li>
+            <li class="flex items-center gap-3"><span class="text-trevusBlue text-xs">◆</span> Técnica de combate &amp; striking</li>
+          </ul>
+
+          <a href="https://www.instagram.com/renatomatsumoto/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-semibold text-sm px-6 py-3 rounded-full transition-colors">
+            @renatomatsumoto <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALERIA COM CARROSSEL ANIMADO (FUNDO ESCURO) ==================== -->
+  <section id="galeria" class="bg-[#0B0F17] text-white py-24 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block mb-3">Galeria</span>
+          <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-white">Dentro do tatame</h2>
+          <p class="text-slate-400 text-base sm:text-lg mt-3">
+            Um pouco do dia a dia da nossa casa — treinos, técnica e comunidade.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="prev-slide" class="w-12 h-12 rounded-full bg-white/5 hover:bg-trevusBlue border border-white/15 flex items-center justify-center transition-colors" aria-label="Foto anterior">←</button>
+          <button id="next-slide" class="w-12 h-12 rounded-full bg-white/5 hover:bg-trevusBlue border border-white/15 flex items-center justify-center transition-colors" aria-label="Próxima foto">→</button>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden">
+        <div id="carousel-track" class="flex gap-6 transition-transform duration-500 ease-out">
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/836813400_18109830311581440_7334862023836303463_n.jpg" alt="Equipe Muay Thai Trevus" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+          </div>
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/763249483_18387151681205615_3181151216442169942_n.jpg" alt="Jiu-Jitsu Trevus" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+          </div>
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/937149987_18406503112205615_7213464551452594711_n.jpg" alt="Treino de Striking Trevus" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+          </div>
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/882989152_18402409783205615_973353032346875726_n.jpg" alt="Atleta Faixa Preta Trevus" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+          </div>
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/913139591_18404590957205615_7286930322860411968_n.jpg" alt="Vitória no Muay Thai Trevus" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+          </div>
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/763500192_18170166709449131_2980079206916058658_n.jpg" alt="Treino Feminino Jiu-Jitsu" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+          </div>
+          <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[31.5%] rounded-3xl overflow-hidden border border-white/10 bg-trevusSurface aspect-[4/5] relative group">
+            <img src="imagens/781425572_18390026005205615_1651398447395246939_n.jpg" alt="Turma de Muay Thai Trevus" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HORÁRIOS COM FILTRO INTERATIVO (FUNDO BRANCO) ==================== -->
+  <section id="horarios" class="bg-white text-slate-900 py-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="mb-10">
+        <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block mb-3">Horários</span>
+        <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-slate-950">Ache sua turma</h2>
+        <p class="text-slate-600 text-base sm:text-lg mt-3">Selecione a modalidade e veja os horários disponíveis.</p>
+      </div>
+
+      <div class="flex flex-wrap gap-3 mb-8" id="filtros-horarios">
+        <button data-filtro="todos" class="btn-filtro px-6 py-2.5 rounded-full font-mono text-xs font-semibold tracking-widest uppercase bg-slate-950 text-white border border-slate-950 transition-all">Todos</button>
+        <button data-filtro="jiujitsu" class="btn-filtro px-6 py-2.5 rounded-full font-mono text-xs font-semibold tracking-widest uppercase bg-white text-slate-700 border border-slate-300 hover:border-slate-900 transition-all">Jiu-Jitsu</button>
+        <button data-filtro="muaythai" class="btn-filtro px-6 py-2.5 rounded-full font-mono text-xs font-semibold tracking-widest uppercase bg-white text-slate-700 border border-slate-300 hover:border-slate-900 transition-all">Muay Thai</button>
+        <button data-filtro="kids" class="btn-filtro px-6 py-2.5 rounded-full font-mono text-xs font-semibold tracking-widest uppercase bg-white text-slate-700 border border-slate-300 hover:border-slate-900 transition-all">Kids</button>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl divide-y divide-slate-200 shadow-sm overflow-hidden">
+        <div class="item-horario p-6 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50 transition-colors" data-categoria="kids jiujitsu">
+          <div class="flex items-center gap-6">
+            <span class="font-display text-2xl sm:text-3xl text-trevusBlue w-36 shrink-0">18:00 – 19:00</span>
+            <div>
+              <h3 class="font-bold text-lg text-slate-950">Jiu-Jitsu Infantojuvenil</h3>
+              <p class="text-sm text-slate-500">Seg, Qua &amp; Sex</p>
+            </div>
+          </div>
+          <span class="self-start sm:self-center font-mono text-xs font-semibold text-trevusBlue bg-blue-50 px-4 py-1.5 rounded-full">KIDS</span>
+        </div>
+
+        <div class="item-horario p-6 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50 transition-colors" data-categoria="jiujitsu">
+          <div class="flex items-center gap-6">
+            <span class="font-display text-2xl sm:text-3xl text-trevusBlue w-36 shrink-0">19:30 – 21:00</span>
+            <div>
+              <h3 class="font-bold text-lg text-slate-950">Jiu-Jitsu Adulto</h3>
+              <p class="text-sm text-slate-500">Seg, Qua &amp; Sex</p>
+            </div>
+          </div>
+          <span class="self-start sm:self-center font-mono text-xs font-semibold text-trevusBlue bg-blue-50 px-4 py-1.5 rounded-full">JIU-JITSU</span>
+        </div>
+
+        <div class="item-horario p-6 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50 transition-colors" data-categoria="muaythai">
+          <div class="flex items-center gap-6">
+            <span class="font-display text-2xl sm:text-3xl text-trevusBlue w-36 shrink-0">19:00 – 20:30</span>
+            <div>
+              <h3 class="font-bold text-lg text-slate-950">Muay Thai</h3>
+              <p class="text-sm text-slate-500">Ter &amp; Qui</p>
+            </div>
+          </div>
+          <span class="self-start sm:self-center font-mono text-xs font-semibold text-trevusBlue bg-blue-50 px-4 py-1.5 rounded-full">MUAY THAI</span>
+        </div>
+
+        <div class="item-horario p-6 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50 transition-colors" data-categoria="jiujitsu">
+          <div class="flex items-center gap-6">
+            <span class="font-display text-2xl sm:text-3xl text-trevusBlue w-36 shrink-0">20:45 – 21:45</span>
+            <div>
+              <h3 class="font-bold text-lg text-slate-950">No Gi</h3>
+              <p class="text-sm text-slate-500">Ter &amp; Qui</p>
+            </div>
+          </div>
+          <span class="self-start sm:self-center font-mono text-xs font-semibold text-trevusBlue bg-blue-50 px-4 py-1.5 rounded-full">JIU-JITSU</span>
+        </div>
+      </div>
+
+      <p class="font-mono text-xs text-slate-400 mt-5">
+        * Funcionamento da academia: Seg a Qui das 08:00 às 22:30 | Sex das 08:00 às 21:30. Confirme a grade completa pelo WhatsApp.
+      </p>
+
+      <div class="mt-7">
+        <button onclick="abrirWhatsApp('Olá! Gostaria de consultar as vagas e horários disponíveis na Trevus.')" class="bg-trevusBlue hover:bg-trevusBlueHover text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:-translate-y-0.5 glow-blue">
+          Consultar vagas no WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PLANOS + PASSO A PASSO (FUNDO CLARO) ==================== -->
+  <section id="planos" class="bg-slate-50 text-slate-900 py-24 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="mb-14">
+        <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block mb-3">Planos</span>
+        <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-slate-950">Comece com uma aula grátis</h2>
+        <p class="text-slate-600 text-base sm:text-lg mt-3 max-w-2xl">
+          Sem enrolação e sem valores escondidos: a primeira aula é cortesia da casa e as condições dos planos mensais você combina direto com a gente.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 mb-16">
+        <div class="relative bg-[#0B0F17] text-white rounded-3xl p-8 sm:p-10 shadow-2xl flex flex-col justify-between">
+          <span class="absolute -top-3.5 left-8 bg-trevusBlue text-white font-mono text-[11px] font-bold tracking-widest uppercase px-4 py-1.5 rounded-full shadow-lg">
+            Recomendado
+          </span>
+          <div>
+            <h3 class="font-display text-2xl uppercase tracking-wide mt-2">Aula Experimental</h3>
+            <span class="font-display text-5xl text-trevusBlue block mt-2">Grátis</span>
+            <p class="text-slate-400 text-sm leading-relaxed mt-4">
+              Sua primeira aula é por nossa conta. Venha conhecer a Trevus sem compromisso. Só traga vontade de treinar.
+            </p>
+            <ul class="space-y-3 mt-7 text-sm text-slate-200">
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-trevusBlue/20 text-trevusBlue flex items-center justify-center text-xs">✓</span> Aula completa na modalidade que escolher</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-trevusBlue/20 text-trevusBlue flex items-center justify-center text-xs">✓</span> Conheça os professores e o tatame</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-trevusBlue/20 text-trevusBlue flex items-center justify-center text-xs">✓</span> Sem compromisso de matrícula</li>
+            </ul>
+          </div>
+          <button onclick="abrirWhatsApp('Olá! Quero agendar minha Aula Experimental Grátis na Trevus!')" class="mt-9 w-full bg-trevusBlue hover:bg-trevusBlueHover text-white font-semibold py-4 rounded-full transition-all glow-blue">
+            Agendar aula grátis ↗
+          </button>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-2xl uppercase tracking-wide text-slate-950 mt-2">Jiu-Jitsu</h3>
+            <span class="font-display text-5xl text-slate-950 block mt-2">Consultar</span>
+            <p class="text-slate-500 text-sm leading-relaxed mt-4">
+              Planos mensais para todas as idades: Kids, adulto, Master e No Gi.
+            </p>
+            <ul class="space-y-3 mt-7 text-sm text-slate-700">
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs">✓</span> Turmas por idade e nível</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs">✓</span> Acompanhamento dos professores</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs">✓</span> Preparação para campeonatos</li>
+            </ul>
+          </div>
+          <button onclick="abrirWhatsApp('Olá! Quero consultar as condições dos planos de Jiu-Jitsu.')" class="mt-9 w-full border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-semibold py-3.5 rounded-full transition-colors">
+            Consultar condições ↗
+          </button>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-2xl uppercase tracking-wide text-slate-950 mt-2">Muay Thai</h3>
+            <span class="font-display text-5xl text-slate-950 block mt-2">Consultar</span>
+            <p class="text-slate-500 text-sm leading-relaxed mt-4">
+              Treine com o Prof. Renato Matsumoto. Planos para todos os níveis, do zero ao fight.
+            </p>
+            <ul class="space-y-3 mt-7 text-sm text-slate-700">
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs">✓</span> Condicionamento físico de elite</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs">✓</span> Técnica de striking completa</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-slate-900 text-white flex items-center justify-center text-xs">✓</span> Ambiente respeitoso e motivador</li>
+            </ul>
+          </div>
+          <button onclick="abrirWhatsApp('Olá! Quero consultar as condições dos planos de Muay Thai.')" class="mt-9 w-full border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-semibold py-3.5 rounded-full transition-colors">
+            Consultar condições ↗
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-8 shadow-sm">
+          <span class="font-display text-5xl text-outline-dark block mb-4">01</span>
+          <h4 class="font-bold text-lg text-slate-950 mb-2">Chama no WhatsApp</h4>
+          <p class="text-sm text-slate-500 leading-relaxed">Clique no botão e fale com a gente — respondemos rápido.</p>
+        </div>
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-8 shadow-sm">
+          <span class="font-display text-5xl text-outline-dark block mb-4">02</span>
+          <h4 class="font-bold text-lg text-slate-950 mb-2">Agende sua aula grátis</h4>
+          <p class="text-sm text-slate-500 leading-relaxed">Escolhemos juntos o melhor horário para a sua aula experimental.</p>
+        </div>
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-8 shadow-sm">
+          <span class="font-display text-5xl text-outline-dark block mb-4">03</span>
+          <h4 class="font-bold text-lg text-slate-950 mb-2">Entra no tatame</h4>
+          <p class="text-sm text-slate-500 leading-relaxed">Venha treinar. A primeira aula é por conta da casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMUNIDADE (FUNDO BRANCO) ==================== -->
+  <section class="bg-white text-slate-900 py-24 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="mb-14">
+        <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block mb-3">A Trevus em poucas palavras</span>
+        <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-slate-950">A fala da nossa comunidade</h2>
+        <p class="text-slate-600 text-base sm:text-lg mt-3 max-w-2xl">
+          Frases que resumem a casa. Depoimentos completos de pais e alunos estão no nosso Google (nota 5.0) e nos destaques do Instagram.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 flex flex-col justify-between min-h-[210px]">
+          <div>
+            <span class="font-display text-4xl text-trevusBlue leading-none block mb-4">“</span>
+            <p class="font-semibold text-lg text-slate-900">“É muito mais do que um lugar.”</p>
+          </div>
+          <span class="font-mono text-[11px] tracking-[0.14em] text-slate-400 uppercase mt-6 block">Trevus Martial Arts · Via Instagram</span>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 flex flex-col justify-between min-h-[210px]">
+          <div>
+            <span class="font-display text-4xl text-trevusBlue leading-none block mb-4">“</span>
+            <p class="font-semibold text-lg text-slate-900">“Novo por aqui? Então, deixa eu te contar um segredo...”</p>
+          </div>
+          <span class="font-mono text-[11px] tracking-[0.14em] text-slate-400 uppercase mt-6 block">Novos alunos são sempre bem-vindos</span>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 flex flex-col justify-between min-h-[210px]">
+          <div>
+            <span class="font-display text-4xl text-trevusBlue leading-none block mb-4">“</span>
+            <p class="font-semibold text-lg text-slate-900">“Formando campeões nos tatames e na vida.”</p>
+          </div>
+          <span class="font-mono text-[11px] tracking-[0.14em] text-slate-400 uppercase mt-6 block">Nosso lema, todos os dias</span>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <a href="https://www.instagram.com/trevusmartialarts/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-semibold px-7 py-3.5 rounded-full transition-colors">
+          Ver depoimentos no Instagram <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTATO + MAPA INTERATIVO (FUNDO ESCURO) ==================== -->
+  <section id="contato" class="bg-[#0B0F17] text-white py-24 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-6 space-y-6">
+          <span class="font-mono text-xs font-semibold tracking-[0.22em] text-trevusBlue uppercase block">Contato &amp; Localização</span>
+          <h2 class="font-display text-5xl sm:text-6xl uppercase leading-[0.95] text-white">
+            Pronto para<br />começar?
+          </h2>
+          <p class="text-slate-400 text-base sm:text-lg max-w-md">
+            Agende sua aula experimental grátis ou venha conhecer nossa estrutura em Umuarama — a gente responde rápido.
+          </p>
+
+          <div class="space-y-3.5 pt-2 max-w-md">
+            <button onclick="abrirWhatsApp('Olá! Vim pelo site da Trevus e quero falar com vocês!')" class="w-full bg-wppGreen hover:bg-green-500 text-slate-950 font-bold px-6 py-4 rounded-2xl flex items-center justify-between transition-all hover:-translate-y-0.5">
+              <span class="flex items-center gap-3">💬 Falar no WhatsApp · (44) 2020-1980</span>
+              <span>↗</span>
+            </button>
+
+            <a href="https://www.instagram.com/trevusmartialarts/" target="_blank" rel="noopener noreferrer" class="w-full bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold px-6 py-4 rounded-2xl flex items-center justify-between transition-all">
+              <span>📷 @trevusmartialarts</span>
+              <span>↗</span>
+            </a>
+
+            <a href="https://www.youtube.com/@trevusmartialarts" target="_blank" rel="noopener noreferrer" class="w-full bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold px-6 py-4 rounded-2xl flex items-center justify-between transition-all">
+              <span>▶ Trevus no YouTube</span>
+              <span>↗</span>
+            </a>
+
+            <div class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-5 flex items-start gap-4">
+              <span class="text-trevusBlue text-xl mt-0.5">📍</span>
+              <div class="space-y-1">
+                <p class="font-bold text-white text-sm">Av. Pres. Castelo Branco, 3203 - Zona VI</p>
+                <p class="text-slate-400 text-xs">Umuarama — PR, 87503-200</p>
+                <p class="text-slate-400 text-xs pt-1">Seg a Qui: 08:00 às 22:30 · Sex: 08:00 às 21:30</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <form id="form-contato" class="bg-trevusSurface/80 border border-white/10 rounded-3xl p-7 sm:p-10 space-y-5 shadow-2xl">
+            <span class="font-mono text-xs font-semibold tracking-[0.2em] text-trevusBlue uppercase block">Mande sua mensagem</span>
+
+            <div>
+              <input id="input-nome" type="text" required placeholder="Seu nome" class="w-full bg-[#0B0F17] border border-white/15 focus:border-trevusBlue rounded-xl px-4 py-3.5 text-white placeholder-slate-500 outline-none transition-colors" />
+            </div>
+
+            <div>
+              <input id="input-whats" type="tel" required placeholder="Seu WhatsApp / telefone" class="w-full bg-[#0B0F17] border border-white/15 focus:border-trevusBlue rounded-xl px-4 py-3.5 text-white placeholder-slate-500 outline-none transition-colors" />
+            </div>
+
+            <div>
+              <select id="input-assunto" class="w-full bg-[#0B0F17] border border-white/15 focus:border-trevusBlue rounded-xl px-4 py-3.5 text-white outline-none transition-colors">
+                <option value="Aula experimental grátis">Aula experimental grátis</option>
+                <option value="Planos de Jiu-Jitsu">Planos de Jiu-Jitsu</option>
+                <option value="Planos de Muay Thai">Planos de Muay Thai</option>
+                <option value="Turmas Kids / Infantojuvenil">Turmas Kids / Infantojuvenil</option>
+              </select>
+            </div>
+
+            <div>
+              <textarea id="input-msg" rows="4" placeholder="Sua mensagem (opcional)" class="w-full bg-[#0B0F17] border border-white/15 focus:border-trevusBlue rounded-xl px-4 py-3.5 text-white placeholder-slate-500 outline-none transition-colors resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-trevusBlue hover:bg-trevusBlueHover text-white font-semibold py-4 rounded-xl transition-all glow-blue flex items-center justify-center gap-2">
+              ✈ Enviar mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Mapa Interativo Google Maps -->
+      <div class="mt-14 rounded-3xl overflow-hidden border border-white/15 shadow-2xl h-80 sm:h-96 bg-trevusSurface">
+        <iframe
+          title="Mapa Trevus Martial Arts Umuarama"
+          src="https://maps.google.com/maps?q=Trevus%20Martial%20Arts%20Av.%20Pres.%20Castelo%20Branco%2C%203203%20Umuarama%20PR&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="bg-[#090C13] text-slate-400 border-t border-white/10 pt-16 pb-10 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-14">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <svg class="w-8 h-8 text-trevusBlue" viewBox="0 0 64 64" fill="currentColor">
+              <circle cx="32" cy="18" r="11" />
+              <circle cx="20" cy="34" r="11" />
+              <circle cx="44" cy="34" r="11" />
+              <path d="M29 41 L35 41 L37 56 L27 56 Z" />
+            </svg>
+            <div class="leading-none">
+              <span class="font-display text-2xl tracking-wider text-white block">TREVUS</span>
+              <span class="font-mono text-[9px] tracking-[0.26em] text-slate-400 uppercase block mt-0.5">MARTIAL ARTS</span>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed max-w-xs">
+            Escola Cristã de Artes Marciais. Jiu-Jitsu e Muay Thai em Umuarama-PR — formando campeões nos tatames e na vida.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs font-semibold tracking-[0.2em] text-slate-500 uppercase mb-4">Navegação</h4>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><a href="#modalidades" class="hover:text-white transition-colors">Modalidades</a></li>
+            <li><a href="#professores" class="hover:text-white transition-colors">Professores</a></li>
+            <li><a href="#galeria" class="hover:text-white transition-colors">Galeria</a></li>
+            <li><a href="#horarios" class="hover:text-white transition-colors">Horários</a></li>
+            <li><a href="#planos" class="hover:text-white transition-colors">Planos</a></li>
+            <li><a href="#contato" class="hover:text-white transition-colors">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-mono text-xs font-semibold tracking-[0.2em] text-slate-500 uppercase mb-4">Contato</h4>
+          <button onclick="abrirWhatsApp('Olá! Vim pelo rodapé do site da Trevus.')" class="text-white hover:text-trevusBlue font-medium text-sm transition-colors block">
+            WhatsApp: (44) 2020-1980 →
+          </button>
+          <p class="text-sm text-slate-400">Av. Pres. Castelo Branco, 3203 - Zona VI</p>
+          <p class="text-sm text-slate-400">Umuarama — PR, 87503-200</p>
+        </div>
+      </div>
+
+      <div class="text-center py-6 select-none">
+        <span class="font-display text-[20vw] sm:text-[150px] lg:text-[190px] leading-none tracking-wider text-outline-light uppercase block">
+          TREVUS
+        </span>
+      </div>
+
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] tracking-[0.18em] text-slate-500 uppercase">
+        <span>© 2026 TREVUS MARTIAL ARTS</span>
+        <span>DISCIPLINA · FÉ · RESPEITO</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <button onclick="abrirWhatsApp('Olá! Gostaria de agendar minha aula experimental grátis na Trevus!')" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-wppGreen hover:bg-green-500 text-white shadow-2xl shadow-green-500/40 flex items-center justify-center transition-transform duration-300 hover:scale-110">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+    </svg>
+  </button>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    const btnMobile = document.getElementById("btn-mobile-menu");
+    const mobileMenu = document.getElementById("mobile-menu");
+    btnMobile.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+    document.querySelectorAll(".mobile-link").forEach(link => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    const botoesFiltro = document.querySelectorAll(".btn-filtro");
+    const itensHorario = document.querySelectorAll(".item-horario");
+
+    botoesFiltro.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const filtro = btn.getAttribute("data-filtro");
+        botoesFiltro.forEach(b => {
+          b.classList.remove("bg-slate-950", "text-white", "border-slate-950");
+          b.classList.add("bg-white", "text-slate-700", "border-slate-300");
+        });
+        btn.classList.remove("bg-white", "text-slate-700", "border-slate-300");
+        btn.classList.add("bg-slate-950", "text-white", "border-slate-950");
+
+        itensHorario.forEach(item => {
+          const cats = item.getAttribute("data-categoria");
+          item.style.display = (filtro === "todos" || cats.includes(filtro)) ? "flex" : "none";
+        });
+      });
+    });
+
+    const track = document.getElementById("carousel-track");
+    const prevBtn = document.getElementById("prev-slide");
+    const nextBtn = document.getElementById("next-slide");
+    let slideIndex = 0;
+
+    function moverCarrossel(novoIdx) {
+      const totalSlides = track.children.length;
+      const visiveis = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 640 ? 2 : 1;
+      const maxIdx = Math.max(0, totalSlides - visiveis);
+      slideIndex = novoIdx > maxIdx ? 0 : novoIdx < 0 ? maxIdx : novoIdx;
+      const larguraCard = track.children[0].getBoundingClientRect().width + 24;
+      track.style.transform = `translateX(-${slideIndex * larguraCard}px)`;
+    }
+
+    nextBtn.addEventListener("click", () => moverCarrossel(slideIndex + 1));
+    prevBtn.addEventListener("click", () => moverCarrossel(slideIndex - 1));
+    setInterval(() => moverCarrossel(slideIndex + 1), 4500);
+
+    document.getElementById("form-contato").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("input-nome").value.trim();
+      const whats = document.getElementById("input-whats").value.trim();
+      const assunto = document.getElementById("input-assunto").value;
+      const msg = document.getElementById("input-msg").value.trim();
+      const textoFinal = `Olá! Meu nome é ${nome} (${whats}).\nAssunto: ${assunto}${msg ? `\nMensagem: ${msg}` : ""}`;
+      abrirWhatsApp(textoFinal);
+    });
+  </script>
+</body>
+</html>
